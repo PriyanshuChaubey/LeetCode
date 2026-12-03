@@ -1,6 +1,5 @@
 class Solution {
     public void sortColors(int[] nums) {
-        
         int endidx = nums.length-1;
         quickSort(nums, 0, endidx);
     }
