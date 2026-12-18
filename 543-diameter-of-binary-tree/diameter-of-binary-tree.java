@@ -14,6 +14,7 @@
  * }
  */
 class Solution {
+    int ans = 0;
     int height(TreeNode node){
         if(node == null){
             return 0;
@@ -22,16 +23,23 @@ class Solution {
         int leftheight = height(node.left);
         int rightheight = height(node.right);
 
+        ans = Math.max(leftheight+rightheight, ans);
+
         return Math.max(leftheight, rightheight)+1;
     }
     public int diameterOfBinaryTree(TreeNode root) {
-        if(root == null) return 0;
+        // if(root == null) return 0;
 
-        int lefttree =  diameterOfBinaryTree(root.left);
-        int righttree =  diameterOfBinaryTree(root.right);
+        // int lefttree =  diameterOfBinaryTree(root.left);
+        // int righttree =  diameterOfBinaryTree(root.right);
 
-        int currDiam = height(root.left) + height(root.right);
+        // int currDiam = height(root.left) + height(root.right);
 
-        return Math.max(currDiam, Math.max(lefttree, righttree));
+        // return Math.max(currDiam, Math.max(lefttree, righttree));
+
+
+        height(root);
+
+        return ans;
     }
 }
