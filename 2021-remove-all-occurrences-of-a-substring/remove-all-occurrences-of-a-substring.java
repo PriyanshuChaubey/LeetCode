@@ -15,7 +15,7 @@ class Solution {
         // return sb.toString();
 
         StringBuilder sb=new StringBuilder(s);
-        int n=s.length();
+        
         while(sb.indexOf(part)!=-1){
             int index=sb.indexOf(part);
             sb.delete(index,index+part.length());
