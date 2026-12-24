@@ -7,19 +7,12 @@ class Solution {
         // }
         // return s;
 
-        // StringBuilder sb = new StringBuilder(s);
-        // while(sb.indexOf(part) != -1){
-        //     int idx = sb.indexOf(part);
-        //     sb.delete(idx, idx+part.length());
-        // }
-        // return sb.toString();
-
-        StringBuilder sb=new StringBuilder(s);
-        
-        while(sb.indexOf(part)!=-1){
-            int index=sb.indexOf(part);
-            sb.delete(index,index+part.length());
+        StringBuilder sb = new StringBuilder(s);
+        while(sb.indexOf(part) != -1){
+            int idx = sb.indexOf(part);
+            sb.delete(idx, idx+part.length());
         }
         return sb.toString();
+
     }
 }
